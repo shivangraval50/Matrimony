@@ -1,0 +1,7 @@
+cat <<EOF > .gitignore
+.DS_Store
+.idea/
+*.xlsx
+*.pptx
+__pycache__/
+EOF

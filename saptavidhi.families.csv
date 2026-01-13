@@ -1,0 +1,162 @@
+_id,father_occupation,mother_occupation,no_of_brother,no_of_sister,no_of_married_brother,no_of_married_sister,user_id,__v
+65fa751468a6997538adcf3b,Business,Homemaker,3,0,1,0,65fa73eb68a6997538adcedb,0
+65fb1b21658be2f802e12d4e,Retired,Homemaker,0,1,0,0,65fb07ea658be2f802e12b2e,0
+65fb1bc3658be2f802e12d7e,Retired,Homemaker,2,1,1,1,65fb07fa658be2f802e12b33,0
+65fd4c5a658be2f802e1314e,Business,Business,2,3,1,2,65fabd59658be2f802e128e1,0
+65fd70b7658be2f802e134fe,Business,Employed,3,0,2,0,65fd5f63658be2f802e13439,0
+65fd9169658be2f802e13564,Business,Retired,1,1,0,0,65fd9024658be2f802e13547,0
+660257c8658be2f802e13a46,Ex Armyman,Homemaker,3,5,1,2,66025498658be2f802e139d7,0
+660262f8658be2f802e13eb0,Retired,Employed,2,1,0,0,660261cf658be2f802e13e4b,0
+6602c8c5658be2f802e14a0c,Employed,Homemaker,2,2,0,0,6602c600658be2f802e1490e,0
+6603b584658be2f802e1511c,Ex Armyman,Retired,2,2,0,0,6603b0a0658be2f802e14fc6,0
+660fb073197085dc2702de6f,Passed Away,Employed,1,1,1,1,660d1f5c197085dc2702d578,0
+660fbd4e197085dc2702e18b,Retired,Homemaker,1,0,1,0,660d53cb197085dc2702d659,0
+660fcde7197085dc2702e5c2,Not Employed,Homemaker,1,1,0,0,660d165e197085dc2702d4e3,0
+66110581197085dc2702eae2,Retired,Homemaker,2,3,1,3,660d4ba0197085dc2702d632,0
+66137660ea6b0eab6c4cf758,Passed Away,Homemaker,3,0,0,0,6612a646ea6b0eab6c4cf521,0
+661545978802e89671b3e131,Not Employed,Homemaker,0,0,0,0,6615414e8802e89671b3dffe,0
+66157d1b8802e89671b3e4f7,Retired,Homemaker,1,1,1,1,66151b878802e89671b3de6f,0
+6616470c8802e89671b3e5db,Passed Away,Homemaker,2,3,1,3,661561a28802e89671b3e45f,0
+6616563a8802e89671b3e81e,Passed Away,Retired,1,1,0,1,660ad01d197085dc2702d122,0
+6616b52a8802e89671b3f0c8,Employed,Homemaker,1,1,0,0,6616b1d08802e89671b3f042,0
+6616da238802e89671b3f1b0,Business,Homemaker,1,0,0,0,6616d9018802e89671b3f17e,0
+66192ff5d4be2befc2268d10,Employed,Employed,1,0,0,0,66192b66d4be2befc2268c91,0
+66194444d4be2befc2268ecc,Business,Homemaker,1,1,1,1,66194274d4be2befc2268d9d,0
+66195223d4be2befc2269073,Retired,Homemaker,1,1,1,1,66194d80d4be2befc2268fb8,0
+66195614d4be2befc22691fc,Passed Away,Homemaker,0,0,0,0,661953b6d4be2befc2269128,0
+6619ce97d4be2befc226967e,Employed,Employed,0,0,0,0,661941e6d4be2befc2268d7d,0
+661a6ad1d4be2befc2269a5a,Passed Away,Homemaker,1,2,1,2,661a5795d4be2befc226993f,0
+661af215d4be2befc2269dd7,Passed Away,Homemaker,1,1,1,1,661aefded4be2befc2269d3b,0
+661bc749d4be2befc226a346,Retired,Passed Away,0,2,0,2,661bc11bd4be2befc226a267,0
+661bee64d4be2befc226a5b3,Business,Homemaker,0,3,0,3,661bc895d4be2befc226a397,0
+66202a0ed4be2befc226b2c5,Retired,Homemaker,1,2,0,0,6620270ed4be2befc226b290,0
+66212969d4be2befc226b50b,Business,Homemaker,0,1,0,1,661e6742d4be2befc226adac,0
+6623dbb4d4be2befc226bca1,Employed,Homemaker,0,0,0,0,66237dd6d4be2befc226baf6,0
+66268f83d4be2befc226c0f4,Passed Away,Homemaker,1,0,1,0,662679e3d4be2befc226bfd9,0
+66278585d4be2befc226c508,Business,Homemaker,0,1,0,1,6627823bd4be2befc226c4b6,0
+66292347d4be2befc226c900,Employed,Homemaker,1,0,0,0,66291fc1d4be2befc226c846,0
+662a825ad4be2befc226cf9e,Not Employed,Homemaker,0,1,0,0,66180469d4be2befc22685b5,0
+662b7363d4be2befc226d145,Retired,Homemaker,1,1,1,1,6618a730d4be2befc2268732,0
+662b7b06d4be2befc226d1b6,Farmer,Homemaker,0,1,0,1,662b43aed4be2befc226cfe4,0
+662b883ad4be2befc226d21d,Passed Away,Homemaker,1,0,0,0,662b4516d4be2befc226d00b,0
+662b9737d4be2befc226d36d,Retired,Homemaker,0,2,0,1,662b94d5d4be2befc226d316,0
+662c81a3d4be2befc226d9bb,Retired,Homemaker,2,1,1,1,662c8019d4be2befc226d97e,0
+662ca683d4be2befc226dae6,Retired,Homemaker,1,2,1,2,662c9a46d4be2befc226da4f,0
+662dc918d4be2befc226e656,Retired,Homemaker,1,0,1,0,662cf75bd4be2befc226e3d7,0
+662e017ad4be2befc226e6f0,Business,Homemaker,1,0,1,0,662db9d3d4be2befc226e616,0
+662e3063d4be2befc226e817,Business,Homemaker,2,0,2,0,662ccd8ed4be2befc226ddbd,0
+662f5f5dd4be2befc226eb0d,Retired,Homemaker,1,0,0,0,662ccbc5d4be2befc226dd60,0
+662f9712d4be2befc226ec3b,Retired,Homemaker,0,1,0,1,662f9427d4be2befc226ebf6,0
+6630c962d4be2befc226f154,Farmer,Homemaker,0,1,0,0,6630c77bd4be2befc226f0c3,0
+6630ce81d4be2befc226f236,Retired,Homemaker,0,0,0,0,6630cd06d4be2befc226f1fa,0
+6631c77fd4be2befc226f656,Employed,Homemaker,1,0,1,0,66311692d4be2befc226f51b,0
+6631c77fd4be2befc226f658,Employed,Homemaker,1,0,1,0,66311692d4be2befc226f51b,0
+6631d73fd4be2befc226f685,Employed,Homemaker,0,1,0,1,6630b1a6d4be2befc226ef77,0
+66324f9dd4be2befc226fa7f,Employed,Homemaker,0,1,0,0,66324d74d4be2befc226f982,0
+6633aebba399ab923f13d6cb,Retired,Homemaker,3,1,0,0,6633ab39a399ab923f13d66c,0
+663632a69ae2db662c854580,Employed,Homemaker,2,1,1,1,66362676f9aa4507bd121048,0
+663633b99ae2db662c8545ca,Not Employed,Homemaker,2,1,1,0,6635e7e3f9aa4507bd12078b,0
+663633c89ae2db662c8545e2,Farmer,Housekeeper,1,1,1,1,6602cac8658be2f802e14bfb,0
+66367822057ced518e9c57ab,Business,Homemaker,1,0,1,0,663674ec057ced518e9c55e1,0
+6638c7c73d2569b168a15b1a,Retired,Homemaker,2,1,0,1,6638ad0d057ced518e9c5dc9,0
+6638f5e750a899892798a7ba,Employed,Homemaker,0,3,0,3,662cad04d4be2befc226db74,0
+6639b6d350a899892798a9dd,Passed Away,Homemaker,1,1,0,0,6639b40350a899892798a940,0
+663b688450a899892798afb5,Retired,Homemaker,1,1,0,1,663b676050a899892798af5c,0
+663b6b0f50a899892798b0ce,Business,Homemaker,1,1,1,0,6630b5c0d4be2befc226efd8,0
+663b9e6d7f60c4b22e67cb8e,Employed,Employed,0,1,0,0,663b97667f60c4b22e67caae,0
+663ba1a97f60c4b22e67cc92,Employed,Employed,0,1,0,1,663b9ec47f60c4b22e67cbd7,0
+663bab8d7f60c4b22e67cf86,Business,Homemaker,0,0,0,0,663ba6157f60c4b22e67cded,0
+663cd6117f60c4b22e67db9b,Business,Homemaker,0,1,0,1,663ca7187f60c4b22e67d7d8,0
+663ce3907f60c4b22e67dc45,Farmer,Homemaker,0,1,0,1,663a612b50a899892798ac15,0
+663fcb367f60c4b22e67eb97,Business,Homemaker,1,0,1,0,663dd0ee7f60c4b22e67e051,0
+6640be797f60c4b22e67ef4e,Farmer,Homemaker,1,0,1,0,6640bb0a7f60c4b22e67ee8b,0
+6644a6764932a4a3595385c5,Employed,Employed,1,0,0,0,663b97c57f60c4b22e67cab3,0
+6644cc504932a4a35953878f,Not Employed,Homemaker,1,1,0,1,6631178ad4be2befc226f559,0
+6645069f4932a4a359538977,Retired,Homemaker,1,0,1,0,664500ef4932a4a35953888f,0
+66450ec44932a4a359538b14,Retired,Homemaker,1,0,1,0,66450c154932a4a359538a4d,0
+6646f9d14932a4a35953925e,Business,Homemaker,0,2,0,0,6646f7f84932a4a35953920e,0
+6649dfee4932a4a359539bf5,Retired,Homemaker,1,0,0,0,6649d94d4932a4a359539b93,0
+6649fc5a4932a4a359539db2,Retired,Homemaker,2,0,2,0,6649f9ed4932a4a359539d7e,0
+664a0cff4932a4a359539e56,Farmer,Homemaker,1,1,0,1,6649d0524932a4a359539af8,0
+664b3c814932a4a35953a135,Employed,Homemaker,1,1,1,1,6649d0544932a4a359539afd,0
+664b62df4932a4a35953a30e,Employed,Homemaker,1,2,0,1,664b5d6f4932a4a35953a23d,0
+664c8ecf4932a4a35953a8c5,Farmer,Homemaker,1,6,1,6,664c87fe4932a4a35953a766,0
+664cd0dd4932a4a35953ae88,Retired,Retired,2,3,2,3,664ccdf74932a4a35953ae2b,0
+664cd84b4932a4a35953aee6,Retired,Retired,2,0,2,0,664cd5f14932a4a35953aeb9,0
+664d895e4932a4a35953b411,Passed Away,Homemaker,2,0,0,0,664d88504932a4a35953b3a5,0
+664dfc9e4932a4a35953b959,Passed Away,Homemaker,3,2,0,1,664dfba34932a4a35953b934,0
+664ecde04932a4a35953c000,Farmer,Homemaker,1,1,0,1,664e3a444932a4a35953bf40,0
+664ed4884932a4a35953c032,Employed,Homemaker,0,3,0,3,664ca62f4932a4a35953acae,0
+664ee24e4932a4a35953c0bd,Retired,Homemaker,1,1,0,1,664ee03d4932a4a35953c087,0
+664f01784932a4a35953c464,Employed,Homemaker,1,1,0,1,664ef52c4932a4a35953c1e6,0
+664f2edd4932a4a35953c741,Retired,Homemaker,1,1,0,0,664f2c8e4932a4a35953c6d2,0
+664f60884932a4a35953cc41,Employed,Homemaker,0,1,0,0,664ef9e34932a4a35953c2cc,0
+664f86204932a4a35953ce62,Retired,Homemaker,2,1,1,1,664f82b74932a4a35953cdd9,0
+665065e64932a4a35953d106,Retired,Homemaker,1,0,1,0,664d88284932a4a35953b390,0
+66508722571da0bcc3c3450d,Employed,Employed,2,1,2,1,665083ee571da0bcc3c34427,0
+66518416571da0bcc3c34b2a,Employed,Homemaker,1,1,0,1,664dcae64932a4a35953b705,0
+6651843e571da0bcc3c34b41,Business,Business,0,0,0,0,66518014571da0bcc3c34a17,0
+665193e7571da0bcc3c34c0e,Retired,Homemaker,3,0,1,0,6650c098571da0bcc3c3485c,0
+6651b1d6571da0bcc3c34cd3,Employed,Passed Away,2,0,2,0,664c98384932a4a35953aad4,0
+66523451571da0bcc3c3515a,Passed Away,Homemaker,1,0,1,0,6617cb3dd4be2befc2268344,0
+665307ec571da0bcc3c352c0,Retired,Homemaker,1,2,0,1,6652f794571da0bcc3c351db,0
+6659c9e620ac9c6404dd970e,Retired,Homemaker,1,0,1,0,6659c44a20ac9c6404dd9660,0
+6659d70f20ac9c6404dd9843,Passed Away,Homemaker,0,1,0,0,6659ca0f20ac9c6404dd9727,0
+665ab95920ac9c6404dd9e1e,Employed,Homemaker,1,2,1,2,66535c29571da0bcc3c3536f,0
+665d405c20ac9c6404ddad6e,Business,Homemaker,0,1,0,0,6656ab82f29db5beb50824bd,0
+665db38420ac9c6404ddaf4e,Retired,Homemaker,2,0,1,0,665db0c320ac9c6404ddaedd,0
+6661fdd05ca4e10a13c86daa,Not Employed,Homemaker,1,0,1,0,6661fad85ca4e10a13c86d47,0
+6662f6b15ca4e10a13c86ee8,Retired,Homemaker,1,1,1,1,664c6cf44932a4a35953a60f,0
+6663f6685ca4e10a13c87203,Passed Away,Homemaker,0,0,0,0,6663f4e25ca4e10a13c871d0,0
+6666df755ca4e10a13c877a9,Business,Homemaker,1,1,0,0,6666dd4e5ca4e10a13c8772b,0
+666751fc5ca4e10a13c87bf1,Business,Homemaker,0,1,0,0,666750c95ca4e10a13c87bb4,0
+6667b37f5ca4e10a13c87dec,Retired,Retired,1,0,1,0,6667ac5b5ca4e10a13c87d30,0
+66680b835ca4e10a13c880d6,Farmer,Homemaker,1,2,0,2,6668089f5ca4e10a13c88055,0
+66681cb85ca4e10a13c88220,Retired,Passed Away,0,2,0,2,666819d25ca4e10a13c881d3,0
+6668323a5ca4e10a13c88fd8,Not Employed,Homemaker,2,0,1,0,66682c1f5ca4e10a13c88f4e,0
+666845845ca4e10a13c892fd,Business,Homemaker,1,1,0,0,666841ba5ca4e10a13c89186,0
+666ac18695a56bb07b886b5b,Employed,Homemaker,1,0,0,0,666aaf7595a56bb07b886750,0
+666d52ea95a56bb07b88798e,Passed Away,Homemaker,0,1,0,0,666ba09c95a56bb07b887407,0
+666d9d2f95a56bb07b887b1f,Employed,Homemaker,2,0,0,0,666d9ae495a56bb07b887ad6,0
+666e6efaf4e408d02c8f4c75,Retired,Employed,1,4,0,0,666e6cdaf4e408d02c8f4c3e,0
+666e850bf4e408d02c8f4d2f,Retired,Homemaker,1,3,1,3,666d871c95a56bb07b887a40,0
+666ebd93f4e408d02c8f4f2e,Business,Homemaker,1,0,0,0,666eb68cf4e408d02c8f4d74,0
+666ee1d3f4e408d02c8f5094,Employed,Homemaker,1,2,1,2,666edd44f4e408d02c8f4fec,0
+666f4435f4e408d02c8f51f1,Passed Away,Employed,2,0,0,0,666d466295a56bb07b8878da,0
+6672b4cef4e408d02c8f5def,Farmer,Homemaker,1,1,0,1,667297f1f4e408d02c8f5d84,0
+6677ae56f4e408d02c8f67e5,Retired,Passed Away,1,3,0,3,6677ab0af4e408d02c8f6797,0
+66780772f4e408d02c8f69fb,Retired,Homemaker,1,4,0,3,6677ee11f4e408d02c8f6936,0
+667c26c9f4e408d02c8fa983,Retired,Homemaker,2,0,1,0,666edcf4f4e408d02c8f4fe7,0
+668789d7fffd77d7c999c433,Business,Employed,1,1,0,0,668784b5f4e408d02c8fbd23,0
+66891655f4e408d02c8fc5e8,Retired,Homemaker,0,3,0,3,6686b747f4e408d02c8fbbf0,0
+668a4d60f4e408d02c8fc771,Business,Homemaker,1,1,1,1,6682c884f4e408d02c8fb356,0
+668bdb0bf4e408d02c8fca7b,Business,Homemaker,1,1,1,1,668bd1d3f4e408d02c8fc92b,0
+668bf077f4e408d02c8fccb9,Retired,Homemaker,0,1,0,1,668be1fef4e408d02c8fcb49,0
+668d17b4f4e408d02c8fd596,Retired,Homemaker,1,0,1,0,668d1324f4e408d02c8fd46f,0
+668d6831f4e408d02c8fdbb7,Business,Homemaker,1,0,0,0,668d16def4e408d02c8fd52e,0
+668fbd6cbe70cc3cbd313d69,bissness,house wife,4,5,4,1,668fbcadbae3fbba0c014bfd,0
+668fde8ef4e408d02c8fea25,Business,Passed Away,0,0,0,0,668fdd34f4e408d02c8fe9d5,0
+6690ad53f4e408d02c8fed60,Passed Away,Homemaker,1,0,0,0,668fa9c8f4e408d02c8fe46b,0
+66914fc1f4e408d02c8ffb66,Employed,Homemaker,2,0,0,0,66914d8bf4e408d02c8ffae1,0
+66924f55f4e408d02c8ffcb1,Farmer,Homemaker,1,1,1,1,666bc4b895a56bb07b8874e7,0
+669349dbf4e408d02c8ffed6,Employed,Homemaker,0,1,0,1,6692a974f4e408d02c8ffcfb,0
+6697a91a955a5f6a96ee1642,Employed,Employed,1,0,0,0,669785d3f4e408d02c9012f9,0
+66992220955a5f6a96ee25c1,Passed Away,Homemaker,1,0,1,0,6698d043955a5f6a96ee23ec,0
+66a163a4955a5f6a96ee3d8e,Farmer,Homemaker,1,1,0,0,66a15d5b955a5f6a96ee3c36,0
+66a48aed955a5f6a96ee41b2,Farmer,Homemaker,0,0,0,0,66a3c017955a5f6a96ee408f,0
+66aa56de955a5f6a96ee4b3c,Business,Homemaker,1,0,0,0,66a871f3955a5f6a96ee46a9,0
+66abe43f955a5f6a96ee5738,Not Employed,Homemaker,1,2,0,2,66abddb8955a5f6a96ee5653,0
+66aeec9d955a5f6a96ee5d28,Passed Away,Homemaker,1,0,0,0,66ae6849955a5f6a96ee5c1c,0
+66dc3f3d91a33f1abcd5eee1,Business,Homemaker,6,5,0,0,66dc3dbedd3d79433c0b347a,0
+66e3d20568e834b685a1f249,Farmer,Homemaker,1,1,0,0,65fa865968a6997538add19c,0
+66e3d69168e834b685a1f4cc,Farmer,Homemaker,1,1,1,0,66e3d5c168e834b685a1f4a9,0
+66e3de4f68e834b685a1fba1,Farmer,Homemaker,1,1,1,0,66e3ddcb68e834b685a1fb7e,0
+6704e320bbbe7dda95179083,Business,Retired,1,1,1,0,6704e280bbbe7dda95178f18,0
+6713b8f1a63c8bf97aafbc6f,Employed,Homemaker,0,1,0,1,671281aca63c8bf97aafbbc3,0
+673c2fb23833c1d8ea1cde3a,Employed,Homemaker,1,0,1,0,673c2c243833c1d8ea1cdd40,0
+673c3c2a3833c1d8ea1ce23d,Retired,Homemaker,2,1,0,0,673c374c3833c1d8ea1ce17e,0
+673c638251de4e7d1afaacf0,Business,Employed,2,2,2,1,673c5d7c51de4e7d1afaa912,0
+673c6f7851de4e7d1afab9c0,Employed,Homemaker,2,0,1,0,673c6eea51de4e7d1afab99d,0
+673c891f06b1b99d198baf5a,Business,Homemaker,2,2,0,1,673c88a606b1b99d198baf27,0
+673c8bd006b1b99d198bc38f,Business,Homemaker,0,1,0,0,673c8ac906b1b99d198bbf7e,0
+675821ec8ccc97e4eb09e60c,Business,Homemaker,1,1,0,0,67519acc1f7e3228ce1d333b,0
